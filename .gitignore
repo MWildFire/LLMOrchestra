@@ -1,0 +1,89 @@
+# --------------------
+# Python / Build
+# --------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Виртуальные окружения
+venv/
+.env/
+.venv/
+env/
+ENV/
+
+# Артефакты сборки
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Логи
+logs/
+*.log
+*.out
+*.err
+
+# Кэш и временные файлы
+*.pid
+*.gz
+*.tmp
+*.swp
+*.swo
+.DS_Store
+
+# --------------------
+# Инструменты тестирования
+# --------------------
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+
+# --------------------
+# Типизация / линтеры
+# --------------------
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pytype/
+.pyre/
+ruff_cache/
+.mruff_cache/
+
+# --------------------
+# IDE / редакторы
+# --------------------
+# VS Code
+.vscode/
+# PyCharm / IntelliJ
+.idea/
+*.iml
+
+# --------------------
+# FastAPI / Uvicorn / Starlette
+# --------------------
+# Если собираешь статику/медиа в отдельные папки
+static/
+media/
+
+# --------------------
+# Docker / Compose (опционально)
+# --------------------
+# Локальные данные контейнеров
+docker-data/
+*.pid
+
+# --------------------
+# Конфиги и секреты
+# --------------------
+# Не храним локальные .env с секретами
+.env.local
+.env.dev
+.env.prod
+.env.test
+
+# Если используешь alembic
+alembic.ini.local
